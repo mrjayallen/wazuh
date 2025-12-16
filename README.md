@@ -194,3 +194,4 @@ Wazuh Copyright (C) 2015-2023 Wazuh Inc. (License GPLv2)
 
 Based on the OSSEC project started by Daniel Cid.
 # wazuh
+# wazuh-main
